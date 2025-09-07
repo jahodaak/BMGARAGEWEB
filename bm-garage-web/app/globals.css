@@ -1,0 +1,7 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* volitelně – jemná typografie (bez dark: v @apply) */
+.prose p { @apply text-zinc-700; }
+.dark .prose p { @apply text-zinc-300; }
