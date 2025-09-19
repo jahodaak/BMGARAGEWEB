@@ -1,0 +1,4 @@
+
+- vyúpnout servery co bìží všechny :  taskkill /F /IM node.exe
+
+zapnout an veøejku :  npx next dev -H 0.0.0.0 -p 3000

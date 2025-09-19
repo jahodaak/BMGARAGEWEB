@@ -58,7 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                             <div>
                                 <h3 className="font-semibold">Otevírací doba</h3>
                                 <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
-                                    Po–Pá: 8:00–17:00<br />So: dle domluvy<br />Ne: zavřeno
+                                    Po–Pá: 8:00–20:00<br />So: dle domluvy<br />Ne: dle domluvy
                                 </p>
                             </div>
                             <div>
@@ -66,7 +66,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                                 <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
                                     Tel: +420 777 000 000<br />
                                     Email: info@bm-garage.cz<br />
-                                    Adresa: Plzeň – doplnit
+                                    Adresa: Plzeň – Na rychtě Hradiště
                                 </p>
                             </div>
                         </div>
